@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Arthur Antunes. || Portifólio Profissional </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Michroma&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Michroma&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap"
+        rel="stylesheet">
+</head>
+
+
+<body>
+    <header>
+        <nav>
+            <a href="#about-me-section" class="nav-item">Sobre mim</a>
+            <a href="#skills-section" class="nav-item">Skills</a>
+            <a href="#secao-projetos" class="nav-item">Projetos</a>
+            <a href="#contato" class="nav-item">Contato</a>
+            <div class="toggle-container">
+                <input type="checkbox" id="dark">
+
+                <label for="dark" class="toggle-button">
+                    <i class="moon">🌙</i>
+                    <i class="sun">☀️</i>
+                </label>
+            </div>
+        </nav>
+    </header>
+    <div class="div-apresentacao">
+        <h1 class="ola">Olá! Eu sou o</h1>
+        <h1 class="arthur">ARTHUR</h1>
+        <h1 class="antunes">ANTUNES.</h1>
+        <h1 class="formando">formando no Colégio Cotemig</h1>
+        <div><img src="1000009431 (2).jpg" alt=""></div>
+    </div>
+    <section id="about-me-section">
+        <h2 class="title">SOBRE MIM</h2>
+        <div class="content-container">
+            <p class="text-block block-1">
+                Olá, eu sou o Arthur Antunes, tenho 16 anos e atualmente
+                estou cursando o ensino médio técnico no Colégio Cotemig.
+            </p>
+
+            <p class="text-block block-2">
+                Que nele, estou aprendendo sobre as linguagens de
+                programação, e desenvolvendo habilidades
+                neças, como no Linux, MySql, C#, HTML, CSS e
+                JavaScript.
+            </p>
+
+            <p class="text-block block-3">
+                Além de programação, também cursei inglês por mais de 6 anos
+                online e em um curso presencial. Estou muito ansioso para entrar e
+                trabalhar nesse ramo tecnológico.
+            </p>
+        </div>
+    </section>
+    <section id="skills-section">
+        <h1 id="h1-skills">SKILLS</h1>
+        <div class="skills">
+            <img onclick="AbrirModal(1)" src="excel-file.png" alt="">
+            <img onclick="AbrirModal(2)" src="js-removebg-preview.png" alt="">
+            <img onclick="AbrirModal(3)" src="linux.png" alt="">
+            <img onclick="AbrirModal(4)" src="hashtag.png" alt="">
+            <img onclick="AbrirModal(5)" src="html (1).png" alt="">
+            <img onclick="AbrirModal(6)" src="figma.png" alt="">
+            <img onclick="AbrirModal(7)" src="cascading-style-sheets.png" alt="">
+            <img onclick="AbrirModal(8)" src="database.png" alt="">
+
+            <div id="iModal" class="modal">
+                <div class="modal-conteudo">
+                    <span class="fechar-btn" onclick="FecharModal()">&times;</span>
+                    <h2 id="modal-title-placeholder">Detalhes da Habilidade</h2>
+                    <p id="modal-text"></p>
+                </div>
+            </div>
+    </section>
+    <section id="secao-projetos">
+        <h2>PROJETOS</h2>
+
+        <div class="projetos-container">
+
+            <div class="projeto-card destaque">
+                <p class="titulo-card">REPRODUÇÃO DE SITE DE FOTOGRAFIA, USANDO DISPLAY FLEX</p>
+                <p class="sub-titulo-card">LINGUAGENS USADAS:</p>
+                <p class="linguagens">CSS E HTML</p>
+                <a href="" target="_blank" class="botao-github">VER NO GITHUB</a>
+            </div>
+
+            <div class="projeto-card">
+                <p class="titulo-card">PROGRAMA DE MATRIZES NO WINDOWS FORMS</p>
+                <p class="sub-titulo-card">LINGUAGENS USADAS:</p>
+                <p class="linguagens">C#</p>
+                <a href="" target="_blank" class="botao-github">VER NO GITHUB</a>
+            </div>
+        </div>
+
+        <div class="ver-mais-container">
+            <a href="#" class="botao-mais-projetos">
+                VER MAIS PROJETOS
+                <i class="img-github"><img src="github (1).png" alt=""></i>
+            </a>
+        </div>
+    </section>
+
+
+    <section id="contato">
+        <h1>CONTATO</h1>
+        <form action="#" method="post" class="contato-form">
+            <label for="nome">nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome">
+
+            <label for="email">email:</label>
+            <input type="email" id="email" name="email" placeholder="Seu email">
+
+            <label for="mensagem">digite sua mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem aqui"></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <div class="social-media">
+            <p>OU</p>
+            <div>
+                <a href="#" class="social-icon"><img src="linkedin.png" alt=""></a>
+                <a href="#" class="social-icon"><img src="github (2).png" alt=""></a>
+                <a href="#" class="social-icon"><img src="instagram (1).png" alt=""></a>
+            </div>
+        </div>
+
+        <footer>
+            <p>Direitos reservados por Arthur Antunes &copy;</p>
+        </footer>
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

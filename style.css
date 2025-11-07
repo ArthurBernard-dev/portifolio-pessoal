@@ -1,0 +1,610 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    height: 510vh;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+
+}
+
+
+body.dark {
+    --background-color: #5c3568;
+    --text-color: #ffffff;
+}
+
+header {
+    background-color: black;
+    padding: 15px 0;
+    text-align: center;
+    opacity: 55%;
+    height: 90px;
+}
+
+nav {
+    display: inline-block;
+}
+
+.nav-item {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px 20px;
+    margin: 0 10px;
+    position: relative;
+    display: inline-block;
+    transition: color 0.3s ease;
+    font-family: "Montserrat", sans-serif;
+}
+
+.nav-item::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 0%;
+    height: 3px;
+    background-color: #5c3568;
+    transition: 0.3s ease-out;
+}
+
+
+.nav-item:hover {
+    color: #ffffff;
+}
+
+.nav-item:hover::after {
+    width: 100%;
+}
+
+.div-apresentacao .ola {
+    color: var(--text-color);
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-weight: 500;
+    font-size: 50px;
+    margin-top: 260px;
+    margin-left: 199px;
+}
+
+.div-apresentacao .arthur {
+    color: var(--text-color);
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    font-size: 78px;
+    margin-left: 310px;
+}
+
+.div-apresentacao .antunes {
+    color: var(--text-color);
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 500;
+    font-size: 78px;
+    margin-left: 390px;
+}
+
+.div-apresentacao {
+    line-height: 70px;
+}
+
+.div-apresentacao div img {
+    width: 30%;
+    height: 70%;
+    margin-left: 60%;
+    margin-top: -400px;
+    border-radius: 10%;
+}
+
+.div-apresentacao .formando {
+    color: var(--text-color);
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 30x;
+    margin-left: 199px;
+}
+
+#about-me-section {
+    background-color: #000000;
+    opacity: 60%;
+    padding: 80px 5%;
+    color: #e0e0e0;
+    width: 100%;
+    margin: 0 auto;
+    height: 600px;
+    font-family: "Montserrat", sans-serif;
+    margin-top: 200px;
+}
+
+.title {
+    font-size: 60px;
+    font-weight: 700;
+    margin-top: 20px;
+    letter-spacing: 2px;
+    border-bottom: 3px solid #6c5ce7;
+    display: inline-block;
+    padding-bottom: 5px;
+    font-family: "Michroma", sans-serif;
+
+}
+
+.content-container {
+    display: flex;
+    gap: 40px;
+}
+
+.text-block {
+    flex: 1;
+    font-size: 25px;
+    line-height: 40px;
+    margin-top: 70px;
+    font-weight: 400;
+}
+
+@media (max-width: 900px) {
+    .content-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.text-block {
+    opacity: 0;
+    animation: fadeIn 0.6s ease-out forwards;
+}
+
+.block-1 {
+    animation-delay: 0.3s;
+}
+
+.block-2 {
+    animation-delay: 0.6s;
+}
+
+.block-3 {
+    animation-delay: 0.9s;
+}
+
+#h1-skills {
+    font-size: 60px;
+    font-weight: 700;
+    margin-top: 40px;
+    letter-spacing: 2px;
+    border-bottom: 3px solid #6c5ce7;
+    display: inline-block;
+    padding-bottom: 5px;
+    font-family: "Michroma", sans-serif;
+    color: var(--text-color);
+    opacity: 80%;
+    margin-left: 39%;
+}
+
+#skills-section {
+    justify-items: center;
+    margin-top: 65px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 12%;
+    gap: 100px;
+    margin-top: 3.5%;
+    
+}
+
+.skills img {
+    width: 220px;
+    margin-top: 50px;
+    height: 220px;
+}
+
+
+#secao-projetos {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+    width: 100%;
+    margin-top: 100px;
+    opacity: 60%;
+}
+
+#secao-projetos h2 {
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    border-bottom: 3px solid #6c5ce7;
+    display: inline-block;
+    padding-bottom: 5px;
+    font-family: "Michroma", sans-serif;
+}
+
+.projetos-container {
+    display: flex;
+    gap: 40px; 
+    justify-content: center; 
+    margin-bottom: 60px;
+    flex-wrap: wrap; 
+    margin-top: 60px;
+}
+
+.projeto-card {
+    background-color: #d9d9d9; 
+    color: #000000; 
+    width: 300px; 
+    padding: 25px;
+    border-radius: 15px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+.titulo-card {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    height: 60px; 
+}
+
+.sub-titulo-card {
+    font-size: 0.9em;
+    margin-top: 15px;
+}
+
+.linguagens {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.botao-github {
+    background-color: #000000; 
+    color: #ffffff; 
+    text-decoration: none;
+    padding: 10px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.botao-github:hover {
+    background-color: #333333;
+}
+
+.ver-mais-container {
+    margin-top: 20px;
+}
+
+.botao-mais-projetos {
+    background-color: #d9d9d9; 
+    color: #000000; 
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 25px; 
+    font-weight: bold;
+    font-size: 1.1em;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.img-github img{
+    width: 40px;
+    height: 40px;
+}
+
+
+
+#contato {
+    width: 100%;
+    background-color: var(--background-color);
+    padding: 40px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    
+}
+
+#contato h1 {
+    margin-left: 500px;
+    margin-bottom: 30px;
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    border-bottom: 3px solid #6c5ce7;
+    display: inline-block;
+    padding-bottom: 5px;
+    font-family: "Michroma", sans-serif;
+}
+
+.contato-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contato-form label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.contato-form input,
+.contato-form textarea {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #5F5AA0;
+    border-radius: 8px;
+    background-color:var(--background-color);
+    color: white;
+}
+
+.contato-form textarea {
+    resize: vertical;
+}
+
+.contato-form button {
+    padding: 12px 20px;
+    font-size: 16px;
+    background-color: #5F5AA0;
+    color:white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contato-form button:hover {
+    background-color: #4B4780;
+}
+
+.social-media {
+    text-align: center;
+    margin-top: 30px;
+    div {
+        display: flex;
+        gap: 30px;
+        justify-content: center;
+    }
+}
+
+.social-media p {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.social-icon {
+    margin-top: 20px;
+
+}
+
+.social-icon img {
+    width: 50px;
+    height: 50px;
+
+ }
+
+
+footer {
+    margin-top: 50px;
+    text-align: center;
+    font-size: 14px;
+    color: #A8A8A8;
+    font-family: "Montserrat", sans-serif;
+}
+
+:root {
+    --background-color: #ffffff;
+    --text-color: #423c3c;
+}
+
+/* --- SEÇÃO DE SKILLS --- */
+
+#skills-section {
+    padding: 50px 20px;
+    background-color: var(--background-color);
+    text-align: center;
+    color: var(--txt-primario);
+}
+
+#h1-skills {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px; /* Espaço entre os cards */
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.skills img {
+    /* Estilo dos "cards" de habilidade */
+    width: 120px; /* Ajuste o tamanho conforme desejar */
+    height: 120px;
+    padding: 20px;
+    background-color: var(--bg-secundario);
+    border-radius: 15px;
+    cursor: pointer;
+    box-shadow: var(--sombra-card);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.skills img:hover {
+    /* Efeito ao passar o mouse */
+    transform: translateY(-8px) scale(1.05); /* Sobe um pouco e aumenta */
+    box-shadow: 0 12px 25px rgba(134, 70, 156, 0.6); /* Sombra mais brilhante/colorida */
+    background-color: #4c3d64; /* Cor de fundo um pouco mais clara/diferente no hover */
+}
+
+/* --- MODAL (Estilos aprimorados) --- */
+
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 100; /* Alto z-index para garantir que fique por cima */
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    overflow: auto; 
+    /* Efeito de fundo desfocado e escuro */
+    background-color: rgba(0, 0, 0, 0.8); 
+    backdrop-filter: blur(5px); /* Efeito de desfoque (moderno, mas verifique o suporte) */
+    padding-top: 60px;
+    /* Transição suave para a aparição do modal (opcional, requer JS para ser perfeito) */
+    transition: opacity 0.3s ease; 
+}
+
+.modal-conteudo {
+    background-color: var(--bg-secundario);
+    color: var(--txt-primario);
+    margin: 5% auto; 
+    padding: 30px 40px; /* Mais padding */
+    border-radius: 12px;
+    width: 90%; 
+    max-width: 550px;
+    position: relative;
+    /* Adicionando uma sombra mais proeminente e suave */
+    box-shadow: var(--sombra-modal);
+    /* Animação de entrada */
+    animation-name: animatetop;
+    animation-duration: 0.4s;
+}
+
+/* Título do Modal */
+.modal-conteudo h2 {
+    color: var(--cor-acento);
+    border-bottom: 2px solid var(--cor-acento);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+/* Texto de Conteúdo */
+#modal-text {
+    line-height: 1.6;
+    font-size: 1.1em;
+    color: var(--txt-secundario);
+}
+
+.fechar-btn {
+    color: var(--txt-secundario);
+    float: right;
+    font-size: 36px; /* Aumentado um pouco */
+    font-weight: 300; /* Mais fino */
+    cursor: pointer;
+    line-height: 1;
+    transition: color 0.3s ease;
+}
+
+.fechar-btn:hover,
+.fechar-btn:focus {
+    color: var(--cor-acento); /* Cor de destaque ao passar o mouse */
+    text-decoration: none;
+    outline: none;
+}
+
+/* Animação para o Conteúdo do Modal */
+@keyframes animatetop {
+    from {top: -150px; opacity: 0} 
+    to {top: 0; opacity: 1}
+}
+
+.toggle-container {
+    z-index: 1000; 
+    margin-left: 1200px;
+    margin-top: -47px;
+}
+
+#dark {
+    display: none; 
+}
+
+.toggle-button {
+    width: 60px; 
+    height: 30px;
+    background: #ccc; 
+    border-radius: 30px;
+    cursor: pointer;
+    display: block;
+    position: relative;
+    transition: background 0.3s ease;
+}
+
+.toggle-button::before {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 26px; 
+    height: 26px;
+    background: #fff; 
+    border-radius: 50%;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+#dark:checked + .toggle-button {
+    background: #3498db; 
+}
+
+#dark:checked + .toggle-button::before {
+    transform: translateX(30px); 
+    background: #f1c40f; 
+}
+
+.toggle-button i {
+    position: absolute;
+    line-height: 30px; 
+    font-size: 16px; 
+    transition: opacity 0.3s ease;
+}
+
+
+.toggle-button .sun {
+    left: 4px; 
+    opacity: 1; 
+}
+.toggle-button .moon {
+    right: 4px; 
+    opacity: 0; 
+}
+/* Ícones no Modo ESCURO */
+#dark:checked + .toggle-button .sun {
+    opacity: 0;
+}
+#dark:checked + .toggle-button .moon {
+    opacity: 1; 
+}
